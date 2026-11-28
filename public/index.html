@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Miu — Anonim Panolar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🐾 Miu</h1>
+    <p class="sub">Anonim konuşma alanı</p>
+  </header>
+
+  <main>
+    <section id="homeView">
+      <form id="newThreadForm" class="card">
+        <h2>Yeni konu</h2>
+        <input name="title" placeholder="Başlık (isteğe bağlı)" maxlength="200" />
+        <textarea name="content" placeholder="Ne düşünüyorsun?" required></textarea>
+        <input name="image_url" placeholder="Resim URL (isteğe bağlı)" />
+        <input name="author_name" placeholder="Takma ad (boş = Anonim)" maxlength="40" />
+        <button>Gönder</button>
+      </form>
+
+      <h2>Konular</h2>
+      <div id="threadList"></div>
+    </section>
+
+    <section id="threadView" hidden>
+      <a href="#" id="backBtn">← Geri</a>
+      <h2 id="threadTitle"></h2>
+      <div id="postList"></div>
+
+      <form id="replyForm" class="card">
+        <h2>Yanıtla</h2>
+        <textarea name="content" placeholder="Yanıtın..." required></textarea>
+        <input name="image_url" placeholder="Resim URL (isteğe bağlı)" />
+        <input name="author_name" placeholder="Takma ad (boş = Anonim)" maxlength="40" />
+        <button>Yanıtla</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
